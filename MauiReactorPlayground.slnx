@@ -1,0 +1,12 @@
+﻿<Solution>
+  <Folder Name="/solution items/">
+    <File Path="global.json" />
+    <File Path=".editorconfig" />
+    <File Path="nuget.config" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src\Maui.Reactor.App\Maui.Reactor.App.csproj" Type="Classic C#" />
+  </Folder>
+</Solution>

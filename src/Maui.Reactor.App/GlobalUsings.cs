@@ -1,0 +1,18 @@
+﻿global using CommunityToolkit.Maui;
+global using Maui.Reactor.App.Models;
+global using Maui.Reactor.App.Models.State;
+global using Maui.Reactor.App.Pages;
+global using Maui.Reactor.App.Resources;
+global using Microsoft.Maui;
+global using Microsoft.Maui.Hosting;
+global using Microsoft.Maui.Graphics;
+global using MauiControls = Microsoft.Maui.Controls;
+global using MauiReactor;
+global using MauiReactor.Animations;
+global using MauiReactor.Canvas;
+global using MauiReactor.HotReload;
+global using MauiReactor.Shapes;
+global using SkiaSharp.Views.Maui.Controls.Hosting;
+global using Grid = MauiReactor.Grid;
+global using ImageButton = MauiReactor.ImageButton;
+global using Shadow = MauiReactor.Shadow;
